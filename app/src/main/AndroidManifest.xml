@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- INTERNET -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- LOCATION -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- STORAGE -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AgriLink2"
+        tools:targetApi="31">
+
+        <!-- GOOGLE MAPS API -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="API KEY" />
+
+        <!-- LAUNCHER -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- AUTH -->
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".SignupActivity" />
+
+        <!-- DASHBOARDS -->
+        <activity android:name=".FarmerDashboardActivity" />
+        <activity android:name=".BuyerDashboardActivity" />
+        <activity android:name=".AdminActivity" />
+
+        <!-- MARKETPLACE -->
+        <activity android:name=".MarketplaceActivity" />
+        <activity android:name=".SellProductActivity" />
+        <activity android:name=".BuyProductsActivity" />
+        <activity android:name=".MyPostsActivity" />
+        <activity android:name=".MyOrdersActivity" />
+        <activity android:name=".ProductDetailActivity" />
+
+        <!-- ADMIN -->
+        <activity android:name=".AdminUsersActivity" />
+        <activity android:name=".AdminPostsActivity" />
+        <activity android:name=".AdminCropTipsActivity" />
+
+        <!-- FEATURES -->
+        <activity android:name=".MapsActivity" />
+        <activity android:name=".WeatherActivity" />
+        <activity android:name=".CropTipsActivity" />
+
+        <!-- FARMER TOOLS -->
+        <activity android:name=".FarmerToolsActivity" />
+        <activity android:name=".FlashlightActivity" />
+        <activity android:name=".GpsActivity" />
+        <activity android:name=".StepCounterActivity" />
+
+
+
+    </application>
+
+</manifest>

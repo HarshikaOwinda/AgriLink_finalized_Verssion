@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fst"
+    android:paddingHorizontal="20dp"
+    android:paddingBottom="24dp"
+    android:clipToPadding="false">
+
+    <!-- TITLE -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="My Posts"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manage your uploaded products"
+        android:textSize="14sp"
+        android:textColor="#E0E0E0"
+        android:layout_below="@id/title"
+        android:layout_marginStart="20dp"/>
+
+    <!-- CONTENT CONTAINER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/title"
+        android:layout_marginTop="50dp"
+        android:padding="16dp"
+        android:background="#CCFFFFFF"
+        android:orientation="vertical"
+        android:elevation="6dp">
+
+        <!-- LIST -->
+        <ListView
+            android:id="@+id/myPostList"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="#DDDDDD"
+            android:dividerHeight="1dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

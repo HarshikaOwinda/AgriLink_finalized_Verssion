@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/fst"
+    android:padding="20dp">
+
+    <!-- PAGE TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Manage Crop Tips"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- TITLE INPUT -->
+    <EditText
+        android:id="@+id/tipTitle"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Tip Title"
+        android:background="@drawable/edittext_bg"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:padding="12dp"/>
+
+    <!-- DESCRIPTION INPUT -->
+    <EditText
+        android:id="@+id/tipDescription"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginTop="12dp"
+        android:gravity="top"
+        android:hint="Tip Description"
+        android:background="@drawable/edittext_bg"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:padding="12dp"/>
+
+    <!-- SAVE BUTTON -->
+    <Button
+        android:id="@+id/btnSaveTip"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="12dp"
+        android:text="Save Crop Tip"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2E7D32"/>
+
+    <!-- LIST TITLE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Saved Tips"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- RECYCLER VIEW -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/tipsRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>
